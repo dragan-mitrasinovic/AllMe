@@ -2,6 +2,7 @@
 
 <div align="center">
 
+[![CI](https://img.shields.io/github/actions/workflow/status/dragan-mitrasinovic/AllMe/ci.yml?branch=master&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/dragan-mitrasinovic/AllMe/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.27-00ADD8?style=for-the-badge&logo=go)](https://go.dev/)
 [![Angular](https://img.shields.io/badge/Angular-22-DD0031?style=for-the-badge&logo=angular)](https://angular.dev/)
 [![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python)](https://python.org/)
@@ -143,6 +144,7 @@ AllMe/
 │   ├── requirements.txt
 │   └── Dockerfile
 │
+├── .github/                            # CI workflow and Dependabot config
 ├── docker-compose.yml                  # Production orchestration
 ├── docker-compose.override.yml.example # Local dev configuration
 └── README.md                           # This file
@@ -303,6 +305,12 @@ POST /face/compare-batch          # Compare batch of images
 GET  /face/job-status/:jobId      # Get processing status
 GET  /health                      # Health check
 ```
+
+---
+
+## ✅ Continuous integration
+
+GitHub Actions (`.github/workflows/ci.yml`) runs on every pull request and every push to `master`: `go vet` and `go test` for the backend, `ng build` and `ng test` for the frontend, and a Docker image build for each of the three services.
 
 ---
 
