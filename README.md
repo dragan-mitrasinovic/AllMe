@@ -8,7 +8,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/dragan-mitrasinovic/AllMe/ci.yml?branch=master&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/dragan-mitrasinovic/AllMe/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.27-00ADD8?style=for-the-badge&logo=go)](https://go.dev/)
 [![Angular](https://img.shields.io/badge/Angular-22-DD0031?style=for-the-badge&logo=angular)](https://angular.dev/)
-[![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python)](https://python.org/)
+[![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=for-the-badge&logo=python)](https://python.org/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker)](https://docker.com/)
 
 </div>
@@ -100,7 +100,7 @@ AllMe is built as a microservices architecture with three main components:
 - **Concurrency:** Goroutines for parallel batch processing
 - **Security:** Middleware for CORS, headers, and authentication
 
-#### Face Service (Python 3.14)
+#### Face Service (Python 3.15)
 - **Framework:** FastAPI for async API handling
 - **ML Library:** face_recognition (built on dlib)
 - **Image Processing:** Pillow for format handling
@@ -164,7 +164,7 @@ AllMe/
 ### For Local Development
 - **Node.js** 24 LTS (npm 11.10+, so `frontend/.npmrc` takes effect)
 - **Go** 1.27+
-- **Python** 3.14 (prebuilt `dlib-bin` wheels, no CMake or compiler needed)
+- **Python** 3.15 (prebuilt `dlib-bin` wheels, no CMake or compiler needed)
 
 ---
 

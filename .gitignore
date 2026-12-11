@@ -36,8 +36,7 @@ temp/
 
 # Local development
 .local/
-# Test 
-data files
+# Test data files
 backend/test/testdata/
 
 # Python bytecode
