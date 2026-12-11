@@ -2,6 +2,9 @@
 
 <div align="center">
 
+**[▶ Try it live at allme.side-projects.online](https://allme.side-projects.online)**
+
+[![Live](https://img.shields.io/website?url=https%3A%2F%2Fallme.side-projects.online&style=for-the-badge&label=Live&up_message=online&down_message=offline)](https://allme.side-projects.online)
 [![CI](https://img.shields.io/github/actions/workflow/status/dragan-mitrasinovic/AllMe/ci.yml?branch=master&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/dragan-mitrasinovic/AllMe/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.27-00ADD8?style=for-the-badge&logo=go)](https://go.dev/)
 [![Angular](https://img.shields.io/badge/Angular-22-DD0031?style=for-the-badge&logo=angular)](https://angular.dev/)
