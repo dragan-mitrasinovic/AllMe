@@ -310,7 +310,7 @@ GET  /health                      # Health check
 
 ## ✅ Continuous integration
 
-GitHub Actions (`.github/workflows/ci.yml`) runs on every pull request and every push to `master`: `go vet` and `go test` for the backend, `ng build` and `ng test` for the frontend, and a Docker image build for each of the three services.
+GitHub Actions (`.github/workflows/ci.yml`) runs on every pull request and every push to `master`: `go vet` and `go test` for the backend, `ng build` and `ng test` for the frontend, and a Docker image build for each of the three services. Dependabot minor/patch PRs merge themselves once all of these pass; majors and failing PRs stay open for review.
 
 ---
 
