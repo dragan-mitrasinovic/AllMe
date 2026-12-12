@@ -1,4 +1,4 @@
-fastapi==0.165.1
+fastapi==0.165.2
 uvicorn==0.55.0
 # Prebuilt dlib wheel, so the image build doesn't compile dlib (slow, memory-hungry).
 # face-recognition is installed with --no-deps in the Dockerfile so it doesn't pull in the source dlib.
